@@ -1,0 +1,1 @@
+ “The problem is there are no simple “right” answers for most Web design questions (at least not for the important ones). What works is good, integrated design that fills a need—carefully thought out, well executed, and tested.” – Steve Krug
