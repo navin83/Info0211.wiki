@@ -3,6 +3,6 @@
 ### This is a wiki hosted for free online using " github " 
 
 ***
-[Another hosting site ](https://www.000webhost.com/)
+[Another hosted page ](http://navinits.net23.net/)
  
 We can host for free or buy a domain and have a site hosted
